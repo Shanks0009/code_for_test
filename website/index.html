@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Acme — Modern Starter</title>
+	<meta name="description" content="A minimal, responsive website starter.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/workspace/website/assets/css/styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a href="#home" class="logo" aria-label="Acme Home">Acme</a>
+			<button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</button>
+			<nav id="primary-nav" class="site-nav">
+				<ul>
+					<li><a href="#features">Features</a></li>
+					<li><a href="#pricing">Pricing</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li><a class="btn btn-small" href="#cta">Get Started</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="home">
+		<section class="hero">
+			<div class="container grid-2">
+				<div class="hero-copy">
+					<h1>Build fast. Ship faster.</h1>
+					<p>A clean, responsive starter so you can focus on your product, not boilerplate.</p>
+					<div class="actions">
+						<a class="btn" href="#cta">Get started</a>
+						<a class="btn btn-secondary" href="#features">Learn more</a>
+					</div>
+				</div>
+				<div class="hero-art" aria-hidden="true">
+					<div class="blob"></div>
+				</div>
+			</div>
+		</section>
+
+		<section id="features" class="section">
+			<div class="container">
+				<h2 class="section-title">Features</h2>
+				<div class="cards">
+					<article class="card">
+						<h3>Responsive by default</h3>
+						<p>Mobile-first layout that scales elegantly to all screen sizes.</p>
+					</article>
+					<article class="card">
+						<h3>Accessible</h3>
+						<p>Keyboard-friendly navigation, contrast-aware colors, and semantic HTML.</p>
+					</article>
+					<article class="card">
+						<h3>Fast</h3>
+						<p>Small CSS and no heavy frameworks. Optimized for performance.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="pricing" class="section alt">
+			<div class="container">
+				<h2 class="section-title">Pricing</h2>
+				<div class="pricing-grid">
+					<div class="price-card">
+						<h3>Starter</h3>
+						<p class="price">$0</p>
+						<ul class="features">
+							<li>Basic components</li>
+							<li>Email support</li>
+						</ul>
+						<a href="#cta" class="btn btn-small">Choose</a>
+					</div>
+					<div class="price-card highlighted">
+						<h3>Pro</h3>
+						<p class="price">$12</p>
+						<ul class="features">
+							<li>Everything in Starter</li>
+							<li>Priority support</li>
+							<li>Extra components</li>
+						</ul>
+						<a href="#cta" class="btn btn-small">Choose</a>
+					</div>
+					<div class="price-card">
+						<h3>Team</h3>
+						<p class="price">$29</p>
+						<ul class="features">
+							<li>Team features</li>
+							<li>SSO support</li>
+							<li>Dedicated help</li>
+						</ul>
+						<a href="#cta" class="btn btn-small">Choose</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section">
+			<div class="container">
+				<h2 class="section-title">Contact us</h2>
+				<form id="contact-form" class="contact-form" novalidate>
+					<div class="form-field">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" required>
+					</div>
+					<div class="form-field">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" required>
+					</div>
+					<div class="form-field">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" required></textarea>
+					</div>
+					<button type="submit" class="btn">Send</button>
+					<p class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+
+		<section id="cta" class="section cta">
+			<div class="container">
+				<h2>Ready to build?</h2>
+				<p>Copy this starter and ship your next idea faster.</p>
+				<a class="btn" href="#home">Back to top</a>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>© <span id="year"></span> Acme Co.</p>
+			<nav class="footer-nav">
+				<a href="#features">Features</a>
+				<a href="#pricing">Pricing</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</footer>
+
+	<script src="/workspace/website/assets/js/main.js" defer></script>
+</body>
+</html>
